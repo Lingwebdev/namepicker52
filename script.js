@@ -823,8 +823,8 @@ function runAutoGuessStep(runId) {
         // Keep the meanings visible for ten seconds, then begin a new set.
         scheduleAutoStep(function () {
             runAutoGuessStep(runId);
-        }, 10000, runId, "guess");
-    }, 5000, runId, "guess");
+        }, 15000, runId, "guess");
+    }, 15000, runId, "guess");
 }
 
 function runAutoMatchRound(runId) {
